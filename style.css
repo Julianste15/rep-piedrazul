@@ -1,0 +1,239 @@
+/* Estilos base*/
+body {
+    font-family: 'Outfit', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8fafc;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+/* Selector de ID: Contenedor principal de la aplicación con espaciado */
+#main-app {
+    padding: 40px; 
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Selector de clase: Sección del encabezado con degradado y sombra */
+.grid-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 40px;
+    background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+    color: #ffffff; 
+    border-radius: 20px;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+/* Estilo para el logo en el encabezado */
+.logo {
+    width: 60px;
+    height: auto;
+    filter: brightness(0) invert(1); 
+}
+
+/* Ajustes para el título h1 */
+.grid-header h1 {
+    font-size: 2rem;
+    margin: 0;
+    font-weight: 700;
+}
+
+/* Banner de introducción con fondo azul claro */
+.intro-banner {
+    text-align: center;
+    padding: 20px;
+    background-color: #dbeafe;
+    border-radius: 15px;
+    margin-bottom: 40px;
+    color: #1e40af;
+    font-weight: 500;
+}
+
+/* Contenedor Grid para organizar las tarjetas de los médicos */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+/* Estilo base para las tarjetas de médicos (Estructura Unificada) */
+.medic-card {
+    display: flex;
+    flex-direction: column;
+    background-color: #ffffff;
+    border-radius: 24px;
+    padding: 30px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+/* Efecto al pasar el ratón sobre la tarjeta */
+.medic-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px -5px rgba(0, 0, 0, 0.1);
+}
+
+/* Contenedor de información del médico */
+.medic-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 25px;
+}
+
+/* Estilo de los títulos de los médicos */
+.medic-info h2 {
+    margin: 0 0 8px 0;
+    font-size: 1.4rem;
+    color: #0f172a;
+}
+
+/* Estilo de la especialidad */
+.specialty {
+    font-weight: 600;
+    margin-bottom: 12px;
+    font-size: 0.95rem;
+}
+
+/* Estilo de la biografía breve */
+.bio {
+    font-size: 0.9rem;
+    color: #64748b;
+    margin-bottom: 15px;
+}
+
+/* Variantes específicas por médico (Alineación y Colores) */
+.medic1 { 
+    border-top: 5px solid #5d1a1a; 
+    background-color: #fdf2f2;
+    text-align: right;
+}
+
+.medic2 { 
+    border-top: 5px solid #7eb300; 
+    background-color: #fafff0;
+    text-align: center;
+}
+
+.medic3 { 
+    border-top: 5px solid #3b82f6; 
+    background-color: #f0f9ff;
+    text-align: left;
+}
+
+/* Opciones de horarios */
+.schedule-options {
+    margin-top: auto;
+    padding-top: 15px;
+}
+
+/* Etiqueta de horarios */
+.schedule-options label {
+    display: block;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #94a3b8;
+    margin-bottom: 5px;
+}
+
+/* Selector de horarios */
+.schedule-select {
+    width: 100%;
+    padding: 8px 12px;
+    border-radius: 10px;
+    border: 1px solid #cbd5e1;
+    background-color: #ffffff;
+    font-family: inherit;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+/* Contenedor inferior para imagen y botón */
+.container-img-buttom {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-top: 1px dashed #cbd5e1;
+    padding-top: 25px;
+    width: 100%;
+}
+
+/* Tamaño y forma de la imagen del médico */
+.container-img-buttom img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 3px solid #e2e8f0;
+}
+
+/* Botón de agendar cita con degradado hexadecimal */
+.schedule-button {
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    color: #ffffff;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    width: 100%;
+    max-width: 200px;
+}
+
+/* Efectos hover del botón */
+.schedule-button:hover {
+    transform: scale(1.02);
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+    opacity: 0.95;
+}
+
+/* Colores de texto específicos por variante */
+.medic1 h2, .medic1 .specialty { color: #a52a2a; }
+.medic2 h2, .medic2 .specialty { color: #4d7c0f; }
+.medic3 h2, .medic3 .specialty { color: #1e3a8a; }
+
+/* Sección de descripción al pie de página */
+.description-page {
+    padding: 40px;
+    background-color: #f5e8d8; /* Color ajustado a hexadecimal puro */
+    border-radius: 24px;
+    margin-top: 40px;
+}
+
+/* Título de la descripción */
+.description-page h2 {
+    color: #3b82f6;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Texto de la descripción */
+.description-page p {
+    max-width: 1800px;
+    margin-bottom: 15px;
+}
+
+/* Ajustes de diseño responsivo (móviles) */
+@media (max-width: 768px) {
+    #main-app {
+        padding: 20px;
+    }
+    .grid-header {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+    .medic-card {
+        text-align: center;
+    }
+}
